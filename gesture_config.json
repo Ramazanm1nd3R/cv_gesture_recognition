@@ -1,0 +1,39 @@
+{
+    "gestures": {
+        "rock": {
+            "action": "open_url",
+            "target": "https://open.spotify.com",
+            "description": "Открыть Spotify 🤘"
+        },
+        "middle_finger": {
+            "action": "open_url",
+            "target": "https://www.google.com/search?q=interesting+fact&tbm=isch",
+            "description": "Интересный факт 🖕"
+        },
+        "peace": {
+            "action": "open_url",
+            "target": "https://www.youtube.com",
+            "description": "YouTube ✌️"
+        },
+        "thumbs_up": {
+            "action": "open_app",
+            "target": "calculator",
+            "description": "Калькулятор 👍"
+        },
+        "fist": {
+            "action": "open_url",
+            "target": "https://github.com",
+            "description": "GitHub ✊"
+        },
+        "pointing": {
+            "action": "open_url",
+            "target": "https://reddit.com",
+            "description": "Reddit ☝️"
+        },
+        "shaka": {
+            "action": "open_url",
+            "target": "https://stackoverflow.com",
+            "description": "StackOverflow 🤙"
+        }
+    }
+}
